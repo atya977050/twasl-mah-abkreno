@@ -1,7 +1,7 @@
 {
-  "name": "tawasul-abqaryno",
+  "name": "halabawy-platform",
   "version": "1.0.0",
-  "description": "تواصل مع عبقرينو",
+  "description": "منصة الهلباوي القانونية",
   "private": true,
   "main": "server.js",
   "scripts": {
